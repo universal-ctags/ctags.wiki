@@ -20,5 +20,5 @@
 |Cygwin    | done  | done  |           | tried    |
 +----------+-------+-------+-----------+----------+
 
-"done" means the test harness works fine.
-"tried" means one tried to make the test harness work but could not.
+* "done" means the test harness works fine.
+* "tried" means one tried to make the test harness work but could not.
